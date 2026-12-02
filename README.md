@@ -4,52 +4,61 @@ A multidisciplinary engineering project to design, build, and validate a physica
 
 ## Engineering objectives
 
-- Develop a differential-drive mobile robot for autonomous navigation on wood, carpet, and concrete.
-- Combine LiDAR and RGB-camera observations with uncertainty-aware sensor fusion.
-- Support dynamic path planning and obstacle avoidance.
-- Design custom electronics and embedded firmware alongside a CAD-designed, primarily 3D-printed chassis.
-- Make engineering decisions traceable to requirements, calculations, and reproducible experiments.
-- Complete the project within the preliminary cost and schedule constraints below.
+- Design, manufacture, and program a fully functional autonomous mobile robot.
+- Prioritize physical construction, mechanical and electrical engineering, embedded systems, integration, and practical testing.
+- Deliver functional autonomous navigation; uncertainty-aware sensor fusion is the primary advanced software feature.
+- Keep research and documentation concise, traceable, and build-oriented.
 
-## Preliminary specifications
+## Approved working requirements baseline
 
-All values below are **preliminary planning targets**, not verified requirements or measured results. They are subject to engineering validation during Phase Zero.
+The design objectives and preliminary performance targets are approved as a working requirements baseline. **Approval does not establish engineering feasibility or physical verification.** See the [system requirements](docs/requirements/system-requirements.md) and [preliminary stopping-distance analysis](docs/calculations/stopping-distance-analysis.md).
 
 | Parameter | Preliminary specification |
 |---|---|
-| Budget ceiling | $750, including tools and materials |
-| Development duration | Approximately 10 months |
-| Weekly commitment | 8 hours during school; 12 hours during breaks |
-| Robot dimensions | Approximately 300 mm |
-| Total mass | 4–6 kg |
-| Payload | 1 kg, included in total mass |
-| Maximum desired speed | Approximately 4 mph |
-| Initial development speed | 0.3–0.6 m/s |
-| Operating surfaces | Wood, carpet, concrete |
-| Drivetrain | Differential drive |
-| Computing architecture | Single-board computer (SBC) plus microcontroller |
-| Perception | LiDAR and RGB camera |
-| Localization constraint | Onboard localization without external cameras or infrastructure-dependent fiducial markers such as AprilTags |
-| Mechanical CAD | Onshape |
-| Manufacturing | Primarily 3D printing |
+| Budget ceiling | $750 including tools and materials; a ceiling, not a spending target |
+| Development duration and time | Approximately 10 months; about 8 hours/week during school and 12 hours/week during breaks |
+| Chassis and mass | Approximately 300 × 300 mm (flexible); 4–6 kg operating mass, maximum 6 kg, including 1 kg payload |
+| Speed | Initial maximum target 0.6 m/s; initial tests approximately 0.3 m/s or lower; 1.79 m/s (4 mph) is a stretch goal |
+| Drivetrain and surfaces | Differential drive; wood, medium-pile carpet, low-pile carpet, and concrete |
+| Floor transition | 10 mm traversal target |
+| Computing and perception | SBC plus microcontroller; onboard RGB camera and LiDAR |
+| Localization | Onboard operation without external cameras or infrastructure-dependent fiducial markers such as AprilTags |
+| Operator control | Laptop dashboard and handheld game controller; independent onboard physical emergency stop |
+| Mechanical design and build | Onshape; primarily 3D printing and manual assembly |
 | Available tools | Temperature-controlled soldering iron and multimeter |
+| Development philosophy | Build-first, iterative integration; practical validation and concise documentation |
 
-No motors, sensors, controller boards, or other hardware have been selected in this repository. No drivetrain calculations or experimental results are asserted as complete.
+No motors, sensors, controller boards, processors, batteries, or communications protocols have been selected. Approved targets are not measured performance.
 
 ## Current development status
 
-**Phase Zero — Requirements and Feasibility (active).** The project scope and initial constraints are established, and initial operating environment characterization is complete ([characterization record](docs/requirements/environment-characterization.md)). The next task is to establish quantitative engineering requirements; drivetrain sizing and feasibility assessment remain open.
+**Phase Zero — Requirements and Feasibility (active).** Project scope, repository setup, operating-environment characterization ([record](docs/requirements/environment-characterization.md)), and the approved working quantitative requirements baseline are complete. The next task is drivetrain speed calculations, followed by drivetrain torque/power analysis and feasibility assessment. No robot capabilities have been physically verified.
 
 ### Phase Zero checklist
 
 - [x] Establish initial project scope and constraints
 - [x] Establish GitHub repository
 - [x] Characterize operating environment
-- [ ] Establish quantitative engineering requirements
+- [x] Establish quantitative engineering requirements
 - [ ] Calculate drivetrain speed requirements
 - [ ] Calculate drivetrain torque and power requirements
 - [ ] Evaluate preliminary feasibility
 - [ ] Complete Phase Zero documentation
+
+## Development sequence
+
+Build and integrate iteratively; the first major functional milestone is a manually controlled physical robot. Do not delay construction for extensive simulation, formal research, or unnecessary documentation.
+
+| Phase | Objective |
+|---|---|
+| 0 | Requirements and feasibility |
+| 1 | Mechanical and electrical design |
+| 2 | Manufacture and assemble a manually controlled mobile robot |
+| 3 | Embedded systems and custom PCB |
+| 4 | Localization and operator interface |
+| 5 | Autonomous mapping and navigation |
+| 6 | Advanced uncertainty-aware sensor fusion and dynamic navigation |
+| 7 | Final integration, reliability improvements, and project presentation |
 
 ## Repository structure
 
@@ -71,12 +80,14 @@ Each directory contains a README explaining its scope and expected contents. Reu
 
 ## Engineering methodology
 
-1. Define measurable requirements, including units, tolerance, priority, rationale, verification method, and status.
+1. Define measurable requirements, with units, priority, rationale, concise verification method, and verification state.
 2. Record assumptions and trace calculations from governing equations to results; identify uncertainty and limitations.
 3. Capture major engineering choices in Architecture Decision Records (ADRs), including alternatives and trade-offs.
 4. Use experiment protocols that identify variables, equipment, procedure, raw-data location, and reproducibility details.
 5. Distinguish assumptions, calculated results, and experimentally verified results in every engineering record. Do not mark an item verified without recorded evidence.
 6. Review cost, mass, schedule, safety, and integration impacts as designs evolve.
+
+Documentation supports construction and engineering decisions; keep it concise and maintainable. The laptop dashboard must provide live map, camera, planned path, destination selection, manual override, and remote stop functions. A handheld game controller is required; see the system requirements for the complete interface baseline.
 
 ## Documentation and engineering conventions
 
