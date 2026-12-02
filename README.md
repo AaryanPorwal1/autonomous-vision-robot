@@ -42,7 +42,7 @@ No motors, sensors, controller boards, or other hardware have been selected in t
 ### Phase Zero checklist
 
 - [x] Establish initial project scope and constraints
-- [ ] Establish GitHub repository
+- [x] Establish GitHub repository
 - [ ] Characterize operating environment
 - [ ] Establish quantitative engineering requirements
 - [ ] Calculate drivetrain speed requirements
