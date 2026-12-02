@@ -31,7 +31,6 @@ cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
 *.o
-*.obj
 *.a
 *.so
 *.dylib
@@ -48,7 +47,6 @@ CMakeCache.txt
 *.swo
 *.bak
 *.orig
-*.log
 simulation/logs/
 
 # IDE and editor local settings
@@ -70,20 +68,8 @@ Desktop.ini
 *.kicad_pcb.lck
 fp-info-cache
 
-# Raw data is stored externally; retain manifests and representative samples.
+# Store raw captures externally under these directories; retain manifests and samples.
 /data/raw/
 /experiments/**/raw/
-*.bag
-*.mcap
-*.db3
-*.pcap
 
-# Raw video recordings; use data/raw or experiments/<id>/raw for these files.
-/data/**/*.mp4
-/data/**/*.mov
-/data/**/*.avi
-/data/**/*.mkv
-/experiments/**/*.mp4
-/experiments/**/*.mov
-/experiments/**/*.avi
-/experiments/**/*.mkv
+# Put raw video recordings in the raw-data directories above.

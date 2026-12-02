@@ -29,6 +29,7 @@ All values below are **preliminary planning targets**, not verified requirements
 | Drivetrain | Differential drive |
 | Computing architecture | Single-board computer (SBC) plus microcontroller |
 | Perception | LiDAR and RGB camera |
+| Localization constraint | Onboard localization without external cameras or infrastructure-dependent fiducial markers such as AprilTags |
 | Mechanical CAD | Onshape |
 | Manufacturing | Primarily 3D printing |
 | Available tools | Temperature-controlled soldering iron and multimeter |
@@ -81,7 +82,7 @@ Each directory contains a README explaining its scope and expected contents. Reu
 
 - Use Markdown for engineering documentation and LaTeX-compatible notation for equations.
 - Use SI units by default; state any non-SI units and conversions explicitly.
-- Use descriptive lowercase kebab-case for documentation (for example, `drivetrain-sizing.md`) and Python modules (for example, `extended_kalman_filter.py`).
+- Use kebab-case for documentation filenames (for example, `drivetrain-sizing.md`) and snake_case for Python module filenames (for example, `extended_kalman_filter.py`).
 - Name CAD milestone exports `chassis-rev01.step`; name photographs `YYYY-MM-DD-description.jpg`.
 - Name decisions `ADR-0001-description.md`, experiments `EXP-001-description.md`, project logs `YYYY-MM-DD.md`, and phase reports `phase-00-feasibility.pdf`.
 - Include the date, revision or identifier, source references, and verification state where relevant. Keep records factual and reproducible.
