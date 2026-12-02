@@ -35,6 +35,26 @@ Proposed minimum navigable passage width: 600 mm.
 
 Surface-specific traction, rolling resistance, vibration, and localization uncertainty will be experimentally characterized after drivetrain development.
 
+### Representative Surface Photographs
+
+The following sanitized photographs document representative surface texture. Original room photographs and location-specific measurements are excluded from this public repository for privacy reasons.
+
+- **SUR-01: Wood**
+
+  ![SUR-01: Wood](../../media/photos/environment/sur-01-wood.jpg)
+
+- **SUR-02: Medium-pile carpet**
+
+  ![SUR-02: Medium-pile carpet](../../media/photos/environment/sur-02-medium-pile-carpet.jpg)
+
+- **SUR-03: Low-pile carpet**
+
+  ![SUR-03: Low-pile carpet](../../media/photos/environment/sur-03-low-pile-carpet.jpg)
+
+- **SUR-04: Concrete**
+
+  ![SUR-04: Concrete](../../media/photos/environment/sur-04-concrete.jpg)
+
 ## 4. Floor Transitions
 
 Maximum measured transition height: 5 mm.
@@ -85,7 +105,7 @@ $$
 C_{\mathrm{turn}}=\frac{609.6-424.26}{2}=92.67\text{ mm}
 $$
 
-The preliminary chassis dimensions are geometrically compatible with the narrowest measured passage under idealized conditions.
+Dedicated turning spaces were not measured. Turning feasibility was assessed geometrically under idealized assumptions. The preliminary chassis dimensions are geometrically compatible with the narrowest measured passage under idealized conditions.
 
 Actual turning performance remains subject to experimental verification.
 
@@ -144,4 +164,4 @@ The robot should support:
 
 The measured operating environment supports continued development of a mobile robotic platform with an approximately 300 mm chassis. Preliminary geometric feasibility has been established, while drivetrain sizing, surface-dependent performance, perception capabilities, and navigation accuracy require further engineering analysis.
 
-Original environmental photographs and location-specific documentation are retained privately and excluded from this public repository for privacy reasons.
+Original room photographs and location-specific measurements are excluded from this public repository for privacy reasons. Only the sanitized representative surface photographs above are included.

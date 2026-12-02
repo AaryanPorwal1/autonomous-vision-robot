@@ -38,13 +38,13 @@ No motors, sensors, controller boards, or other hardware have been selected in t
 
 ## Current development status
 
-**Phase Zero — Requirements and Feasibility (active).** The project scope and initial constraints have been established. Quantitative requirements, environment characterization, drivetrain sizing, and feasibility assessment remain open.
+**Phase Zero — Requirements and Feasibility (active).** The project scope and initial constraints are established, and initial operating environment characterization is complete ([characterization record](docs/requirements/environment-characterization.md)). The next task is to establish quantitative engineering requirements; drivetrain sizing and feasibility assessment remain open.
 
 ### Phase Zero checklist
 
 - [x] Establish initial project scope and constraints
 - [x] Establish GitHub repository
-- [ ] Characterize operating environment
+- [x] Characterize operating environment
 - [ ] Establish quantitative engineering requirements
 - [ ] Calculate drivetrain speed requirements
 - [ ] Calculate drivetrain torque and power requirements
