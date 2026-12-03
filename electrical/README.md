@@ -1,7 +1,3 @@
 # Electrical
 
-**Purpose:** Maintain the robot's electrical design and integration record.
-
-**Contents:** Schematics, PCB design files, wiring documentation, and electrical bills of materials.
-
-**Conventions:** Use SI units, consistent net/component labels, and revisioned design records. Do not commit credentials or unreviewed fabrication outputs.
+Electrical design begins in Phase 2 after component selection. Use KiCad for the planned custom microcontroller PCB; prototype critical circuits with development boards before manufacturing.

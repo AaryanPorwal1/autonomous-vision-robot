@@ -1,7 +1,3 @@
 # Firmware
 
-**Purpose:** Hold embedded firmware source, public interfaces, and tests when firmware development begins.
-
-**Contents:** `src/`, `include/`, and `tests/`. No firmware or microcontroller platform is selected yet.
-
-**Conventions:** Use descriptive filenames, document units at interfaces, and keep hardware assumptions and verification status explicit.
+Firmware development is planned for Phase 4. The intended work includes C/C++ motor control, encoder processing, closed-loop velocity control, watchdogs, and safe communication with the SBC. No platform is selected yet.

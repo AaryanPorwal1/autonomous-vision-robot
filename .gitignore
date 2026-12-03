@@ -47,7 +47,6 @@ CMakeCache.txt
 *.swo
 *.bak
 *.orig
-simulation/logs/
 
 # IDE and editor local settings
 .idea/
@@ -67,9 +66,3 @@ Desktop.ini
 *.kicad_sch.lck
 *.kicad_pcb.lck
 fp-info-cache
-
-# Store raw captures externally under these directories; retain manifests and samples.
-/data/raw/
-/experiments/**/raw/
-
-# Put raw video recordings in the raw-data directories above.
